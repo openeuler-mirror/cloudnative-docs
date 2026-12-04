@@ -272,7 +272,7 @@ busybox             latest              e02e811dd08f        2 years ago         
 
 Syntax:  **docker login \[**_options_**\] \[**_server_**\]**
 
-Function: Logs in to an image server. If no server is specified, the system logs in to  **<https://index.docker.io/v1/>**  by default.
+Function: Logs in to an image server.
 
 Parameter description:
 
@@ -292,7 +292,7 @@ sudo docker login
 
 Syntax:  **docker logout \[**_server_**\]**
 
-Function: Logs out of an image server. If no server is specified, the system logs out of  **<https://index.docker.io/v1/>**  by default.
+Function: Logs out of an image server.
 
 Parameter description: none.
 
