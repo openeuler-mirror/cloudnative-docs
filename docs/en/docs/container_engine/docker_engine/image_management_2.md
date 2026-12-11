@@ -292,7 +292,7 @@ sudo docker login
 
 Syntax:  **docker logout \[**_server_**\]**
 
-Function: Logs out of an image server. If no server is specified, the system logs out of  **<https://index.docker.io/v1/>**  by default.
+Function: Logs out of an image server.
 
 Parameter description: none.
 
